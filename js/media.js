@@ -28,7 +28,7 @@ window.MEDIA = {
   seal: [
     { type: 'image', src: 'assets/pics/02.Experience/4.jpg', caption: 'Former Speaker of Parliament and Ambassador UAE to USA' },
     { type: 'image', src: 'assets/pics/02.Experience/3.png', caption: 'Ambassador of Pakistan to UAE' },
-    { type: 'image', src: 'assets/pics/02.Experience/2.png', caption: 'Hosting US Embassy Representative' }
+    { type: 'image', src: 'assets/pics/02.Experience/2.png', caption: 'Hosting Foreign Affairs Executive at US Embassy  - Mrs. Miriam Murray' }
   ],
   workshop: [
     { type: 'image', src: 'assets/pics/02.Experience/5.png', caption: '' },
